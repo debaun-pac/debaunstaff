@@ -19,7 +19,7 @@ If you’re new to the DeBaun PAC crew, feel free to sign up for events even if 
 
 _Call Time: 7:30 p.m., Event Time: 9 p.m.-11 p.m._
 
-- Stage Manager:
+- Stage Manager: Carl
 - House Manager: Christian
 - Sound Op: Oks
 - Light Op: Kayla/Shawna
@@ -134,3 +134,13 @@ _Call Time: 2 p.m., Event Time: 3 p.m.-4:30 p.m._
 - House Manager: Michael
 - Sound Op: Carl
 - Usher: Vincent
+
+### Monday, December 21
+
+<ins>**Iranian Student Association Movie Night**<ins>
+
+_Call Time: 6:00 p.m. Event Time: 6:30-10:00 p.m._
+
+- Sound Op:
+- House Manager:
+
