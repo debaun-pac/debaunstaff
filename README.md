@@ -13,50 +13,6 @@ If you’re new to the DeBaun PAC crew, feel free to sign up for events even if 
 *(at DeBaun Auditorium unless otherwise noted)*
 
 
-### Tuesday, December 1
-
-<ins>**Lip Sync**<ins>
-
-_Call Time: 7:30 p.m., Event Time: 9 p.m.-11 p.m._
-
-- Stage Manager: Carl
-- House Manager: Christian
-- Sound Op: Oks
-- Light Op: Kayla/Shawna
-- Usher: Vincent
-- Spot Op: Hima
-- Spot Op: Julia
-
-### Wednesday, December 2
-
-<ins>**Winter Wonderland Audio/Lighting Setup**<ins>
-
-_Setup Time: 11 a.m._ 
-
-- Crew:
-- Crew:
-
-_Event Time: 3:30-6:30 p.m._ 
-
-- Crew: Michael
-- Crew:
-
-_Breakdown: 6:30-7:30 p.m._
-
-- Crew:
-- Crew:
-
-<ins>**Order of the Engineer Induction Ceremony**<ins>
-
-*Change stage setup to Jazz Band afterward
-
-_Call Time: 12 p.m., Event Time: 1 p.m.-3 p.m._
-
-- Stage Manager: Jayden
-- House Manager: Michael
-- Sound Op: Kayla
-- Usher:
-
 ### Friday, December 4
 
 <ins>**Concert Band Dress Rehearsal**<ins>
