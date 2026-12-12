@@ -91,12 +91,3 @@ _Call Time: 2 p.m., Event Time: 3 p.m.-4:30 p.m._
 - Sound Op: Carl
 - Usher: Vincent
 
-### Monday, December 21
-
-<ins>**Iranian Student Association Movie Night**<ins>
-
-_Call Time: 6:00 p.m. Event Time: 6:30-10:00 p.m._
-
-- Sound Op:
-- House Manager:
-
