@@ -13,72 +13,6 @@ If you’re new to the DeBaun PAC crew, feel free to sign up for events even if 
 *(at DeBaun Auditorium unless otherwise noted)*
 
 
-### Friday, December 4
-
-<ins>**Concert Band Dress Rehearsal**<ins>
-
-_Call Time: 5:30 p.m., Rehearsal Time: 6 p.m.-9 p.m._
-
-- Stage Manager: Shawna?
-- Sound Op: Oks
-
-### Saturday, December 5
-
-<ins>**Concert Band Concert**<ins>
-
-_Call Time: 6:30 p.m., Concert Time: 8 p.m.-10 p.m._
-
-*Change stage setup to Choir afterward
-
-- Stage Manager: Shawna
-- House Manager: Jayden
-- Sound Op: Oks
-- Usher: 
-
-### Monday, December 7
-
-<ins>**Choir Rehearsal**<ins>
-
-_Call Time: 5:45 p.m., Rehearsal Time: 6 p.m.-9 p.m._
-
-- Sound Op: Oks
-
-### Thursday, December 10
-
-<ins>**Choir Rehearsal**<ins>
-
-_Call Time: 5:45 p.m., Rehearsal Time: 6 p.m.-9 p.m._
-
-- Sound Op: Oks
-
-### Friday, December 11
-
-<ins>**Jazz Band Concert**<ins>
-
-_Call Time: 6:30 p.m., Concert Time: 8 p.m.-10p.m._
-
-- Stage Manager: Jayden
-- House Manager: Kayla
-- Sound Op: Carl
-- Usher: Oks
-
-### Saturday, December 12
-
-<ins>**Choir Tech**<ins>
-
-_Call Time: 1:30 p.m., Rehearsal Time: 2 p.m.-5 p.m._
-
-- Stage Manager: Jayden
-- Sound Op: Oks
-
-<ins>**Choir Concert**<ins>
-
-_Call Time: 7 p.m., Concert Time: 8 p.m.-10p.m._
-
-- Stage Manager: Jayden
-- House Manager: 
-- Sound Op: Oks
-- Usher: 
 
 ### Wednesday, December 16
 
@@ -89,5 +23,5 @@ _Call Time: 2 p.m., Event Time: 3 p.m.-4:30 p.m._
 - Stage Manager: Shawna
 - House Manager: Michael
 - Sound Op: Carl
-- Usher: Vincent
+- Usher: 
 
